@@ -2,12 +2,7 @@
 
 I saw Griffpatch's 2D Minecraft on Scratch and thought it was really cool, but it was
 missing a lot of features from the real game. So I made this version to add them.
-
-It's still a Scratch project underneath, so I kept it that way. The whole game is the
-Scratch blocks in `extracted-sb3-file/project.json`. I added a small browser player so you
-can run it without opening Scratch, and I wrote down how most of the game works in `docs/`
-so it's easier to change. So far I've added things like enchantment levels, so Sharpness
-goes from I to V and you level it up on the anvil.
+If you dont want to set it up you can just play here:https://paper-minecraft-jl6r.onrender.com/
 
 ## Playing it
 
