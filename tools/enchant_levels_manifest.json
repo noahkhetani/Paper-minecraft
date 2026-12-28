@@ -1,0 +1,368 @@
+{
+ "version": 2,
+ "block_data_len": 39983,
+ "recipes_len": 5892,
+ "enchant_data": [
+  "Bow",
+  355,
+  "shovel",
+  537,
+  538,
+  539,
+  "axe",
+  540,
+  541,
+  542,
+  "sword",
+  544,
+  545,
+  546,
+  "pickaxe",
+  525,
+  526,
+  527,
+  528,
+  529,
+  530,
+  531,
+  532,
+  "chestplate ",
+  552,
+  "hemet ",
+  551,
+  "legigngs ",
+  533,
+  "",
+  "Ancient City ",
+  313,
+  326,
+  327,
+  334,
+  336,
+  "",
+  "-- Diamond Helmet",
+  332,
+  "-- Diamond Chestplate",
+  331,
+  "-- Diamond Leggings",
+  333,
+  "-- Fishing Rod",
+  1335,
+  1408,
+  1409,
+  "-Mace",
+  "1668",
+  "1723"
+ ],
+ "names": {
+  "313": "Enchanted Book (Sharpness)",
+  "315": "Diamond Pickaxe (Efficiency)",
+  "316": "Diamond Pickaxe (Efficiency, Mending)",
+  "327": "Enchanted Book (Efficiency)",
+  "328": "Diamond Sword (Sharpness)",
+  "330": "Diamond Sword (Sharpness, Mending)",
+  "331": "Diamond Chestplate (Protection)",
+  "332": "Diamond Helmet (Protection)",
+  "333": "Diamond Leggings (Protection)",
+  "334": "Enchanted Book (Protection)",
+  "434": "Diamond Axe (Efficiency)",
+  "435": "Diamond Axe (Sharpness)",
+  "437": "Diamond Axe (Sharpness, Mending)",
+  "438": "Diamond Axe (Efficiency, Mending)",
+  "439": "Diamond Axe (Efficiency, Sharpness)",
+  "440": "Diamond Shovel (Efficiency)",
+  "442": "Diamond Shovel (Efficiency, Mending)",
+  "446": "Diamond Pickaxe (Efficiency, Silk Touch)",
+  "449": "Diamond Pickaxe (Efficiency, Fortune)",
+  "524": "Netherite Pickaxe (Efficiency)",
+  "528": "Netherite Pickaxe (Efficiency, Mending)",
+  "529": "Netherite Pickaxe (Efficiency, Silk Touch)",
+  "530": "Netherite Pickaxe (Efficiency, Fortune)",
+  "533": "Netherite Axe (Efficiency)",
+  "535": "Netherite Axe (Efficiency, Mending)",
+  "537": "Netherite Shovel (Efficiency)",
+  "539": "Netherite Shovel (Efficiency, Mending)",
+  "540": "Netherite Axe (Sharpness)",
+  "541": "Netherite Axe (Sharpness, Mending)",
+  "542": "Netherite Axe (Efficiency, Sharpness)",
+  "544": "Netherite Sword (Sharpness)",
+  "546": "Netherite Sword (Sharpness, Mending)",
+  "551": "Netherite Helmet (Protection)",
+  "552": "Netherite Chestplate (Protection)",
+  "553": "Netherite Leggings (Protection)",
+  "726": "Netherite Boots (Protection)",
+  "727": "Diamond Boots (Protection)",
+  "845": "Enchanted Book (Unbreaking)",
+  "945": "Netherite Pickaxe (Unbreaking)",
+  "946": "Netherite Pickaxe (Unbreaking, Silk Touch)",
+  "947": "Netherite Pickaxe (Unbreaking, Mending)",
+  "948": "Netherite Pickaxe (Unbreaking, Fortune)",
+  "949": "Netherite Pickaxe (Unbreaking, Efficiency)",
+  "951": "Netherite Axe (Unbreaking)",
+  "952": "Netherite Axe (Unbreaking, Effiency)",
+  "953": "Netherite Axe (Unbreaking, Mending)",
+  "1410": "Netherite Boots (Frost Walker, Protection)",
+  "1411": "Netherite Boots (Soul Speed, Protection)",
+  "1417": "Netherite Boots (Protection, Feather Falling)",
+  "1579": "Netherite Helmet (Mending, Protection)",
+  "1581": "Netherite Chestplate (Mending, Protection)",
+  "1585": "Netherite Leggings (Mending, Protection)"
+ },
+ "randoms": {
+  "-- EN Netherite Shovel": [
+   "4",
+   "6"
+  ],
+  "-- EN Netherite Axe": [
+   "8",
+   "10"
+  ],
+  "-- EN Netherite Sword": [
+   "12",
+   "14"
+  ],
+  "-- EN Netherite Pickaxe": [
+   "16",
+   "23"
+  ],
+  "-- Enchanted Fishing Rod": [
+   "45",
+   "47"
+  ],
+  "--EN mace": [
+   "49",
+   "50"
+  ]
+ },
+ "retargeted": [
+  [
+   583,
+   "315",
+   "1908"
+  ],
+  [
+   589,
+   "316",
+   "1912"
+  ],
+  [
+   613,
+   "328",
+   "1920"
+  ],
+  [
+   631,
+   "330",
+   "1924"
+  ],
+  [
+   637,
+   "331",
+   "1928"
+  ],
+  [
+   649,
+   "333",
+   "1934"
+  ],
+  [
+   973,
+   "434",
+   "1940"
+  ],
+  [
+   1009,
+   "438",
+   "1952"
+  ],
+  [
+   1015,
+   "439",
+   "1956"
+  ],
+  [
+   1075,
+   "449",
+   "1992"
+  ],
+  [
+   1459,
+   "446",
+   "1988"
+  ],
+  [
+   1519,
+   "524",
+   "1996"
+  ],
+  [
+   1561,
+   "528",
+   "2000"
+  ],
+  [
+   1597,
+   "529",
+   "2004"
+  ],
+  [
+   1603,
+   "530",
+   "2008"
+  ],
+  [
+   1639,
+   "533",
+   "2012"
+  ],
+  [
+   1651,
+   "535",
+   "2016"
+  ],
+  [
+   1723,
+   "540",
+   "2028"
+  ],
+  [
+   1729,
+   "542",
+   "2038"
+  ],
+  [
+   1741,
+   "541",
+   "2032"
+  ],
+  [
+   1747,
+   "542",
+   "2041"
+  ],
+  [
+   1783,
+   "544",
+   "2060"
+  ],
+  [
+   1855,
+   "553",
+   "2074"
+  ],
+  [
+   2461,
+   "727",
+   "2080"
+  ],
+  [
+   3079,
+   "945",
+   "2085"
+  ],
+  [
+   3121,
+   "952",
+   "2109"
+  ],
+  [
+   3127,
+   "953",
+   "2123"
+  ],
+  [
+   4165,
+   "1335",
+   "1410"
+  ],
+  [
+   4765,
+   "1585",
+   "2140"
+  ]
+ ],
+ "guard": [
+  "+%",
+  "bvo"
+ ],
+ "block_data_applied_len": 45002,
+ "recipes_applied_len": 14970,
+ "enchant_data_applied": [
+  "Bow",
+  355,
+  "shovel",
+  537,
+  2020,
+  2021,
+  538,
+  539,
+  2024,
+  2025,
+  "axe",
+  2028,
+  2029,
+  540,
+  2032,
+  2033,
+  541,
+  2036,
+  2037,
+  2038,
+  2041,
+  2042,
+  542,
+  2045,
+  2046,
+  2047,
+  "sword",
+  2060,
+  2061,
+  2062,
+  545,
+  2064,
+  2065,
+  2066,
+  "pickaxe",
+  525,
+  526,
+  527,
+  2000,
+  528,
+  2001,
+  2004,
+  529,
+  2005,
+  2008,
+  530,
+  2009,
+  531,
+  532,
+  "chestplate ",
+  552,
+  "hemet ",
+  551,
+  "legigngs ",
+  533,
+  "",
+  "Ancient City ",
+  313,
+  326,
+  327,
+  334,
+  336,
+  "",
+  "-- Diamond Helmet",
+  332,
+  "-- Diamond Chestplate",
+  331,
+  "-- Diamond Leggings",
+  333,
+  "-- Fishing Rod",
+  1335,
+  1408,
+  1409,
+  "-Mace",
+  "1668",
+  "1723"
+ ]
+}

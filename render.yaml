@@ -1,0 +1,11 @@
+# Render blueprint: serves the browser player as a static site.
+# The build zips extracted-sb3-file/ and packages it with @turbowarp/packager into player/dist.
+services:
+  - type: web
+    name: paper-minecraft
+    runtime: static
+    buildCommand: cd player && npm ci && npm run build:player
+    staticPublishPath: player/dist
+    envVars:
+      - key: NODE_VERSION
+        value: 22
